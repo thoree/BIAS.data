@@ -13,7 +13,7 @@ Install the package from GitHub by
 ``` r
 pak::pak("thoree/BIAS.data")
 ```
-Below re some obsolete ways to install that may still work:
+Below are some obsolete ways to install that may still work:
 
 ``` r
 if(!require(devtools)) install.packages("devtools")
