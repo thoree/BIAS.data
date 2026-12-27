@@ -11,6 +11,11 @@ these courses, the data can be used in any other course as well.
 Install the package from GitHub by
 
 ``` r
+pak::pak("thoree/BIAS.data")
+```
+Below re some obsolete ways to install that may still work:
+
+``` r
 if(!require(devtools)) install.packages("devtools")
 devtools::install_github("thoree/BIAS.data")
 ```
